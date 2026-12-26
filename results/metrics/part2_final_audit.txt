@@ -1,0 +1,72 @@
+========================================
+ TACO DATA PIPELINE — DATASET AUDIT
+========================================
+===== MATERIAL MAPPING CHECK =====
+Official categories : 60
+Mapped categories   : 60
+Unmapped categories : 0
+Mapping check: PASS
+
+===== MATERIAL DISTRIBUTION =====
+Material              Objects      Share     Images
+PLASTIC                  2118     44.27%       1076
+METAL                     544     11.37%        286
+GLASS                     254      5.31%         95
+PAPER_CARDBOARD           456      9.53%        321
+NON_TARGET               1412     29.52%        561
+
+Total object annotations: 4784
+
+===== IMAGE INTEGRITY CHECK =====
+Images listed              : 1500
+Readable images            : 1500
+Missing files              : 0
+Unreadable files           : 0
+Exact dimensions           : 1348
+Width/height swapped       : 152
+Other dimension mismatches : 0
+Image readability: PASS
+
+===== PREPARED IMAGE DATASET =====
+Copied unchanged : 1339
+EXIF corrected   : 161
+Failed           : 0
+Prepared total   : 1500
+ORIENTATION PREPARATION: PASS
+
+===== FROZEN SPLIT VERIFICATION =====
+Expected SHA-256: 7b6c36383fd697672bbfd4a4da4bfb930e7af82fbabcf9f9f36977f7721eb83e
+Actual SHA-256  : 7b6c36383fd697672bbfd4a4da4bfb930e7af82fbabcf9f9f36977f7721eb83e
+Frozen split hash: MATCH
+
+===== MODEL DATASET BUILD =====
+
+CLASSIFICATION CROPS
+Generated crops : 4784
+Invalid crops   : 0
+fold0 crops      : 860
+fold1 crops      : 901
+fold2 crops      : 1119
+fold3 crops      : 939
+fold4 crops      : 965
+
+PLASTIC            2118
+METAL              544
+GLASS              254
+PAPER_CARDBOARD    456
+NON_TARGET         1412
+
+DETECTION
+Valid boxes     : 4784
+Invalid boxes   : 0
+Detection CSV   : data/model_data/detection/annotations.csv
+
+SEGMENTATION
+Valid polygons  : 4784
+Boundary corrected: 6
+Invalid polygons  : 0
+Segmentation CSV: data/model_data/segmentation/annotations.csv
+
+PART 2 MODEL DATA BUILD: PASS
+
+Dataset audit stage completed.

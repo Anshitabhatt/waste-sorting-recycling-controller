@@ -1,0 +1,49 @@
+# ===== Java / Maven =====
+target/
+*.class
+
+# ===== macOS =====
+.DS_Store
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.iml
+
+# ===== Temporary files =====
+cp.txt
+*.log
+
+# ===== Python =====
+__pycache__/
+*.pyc
+.venv/
+venv/
+yolo-export-env/
+
+# ===== Raw / prepared datasets =====
+data/raw/
+data/model_data/
+
+# ===== Large model weights =====
+*.pt
+*.torchscript
+*.params
+
+# ===== Large training directories =====
+models/
+
+# ===== Generated GUI files =====
+results/gui/
+
+# ===== Generated YOLO datasets =====
+data/yolo-waste/
+data/segmentation/
+
+# ===== Large/generated dataset directories =====
+data/raw/
+data/prepared/
+data/model_data/
+data/yolo-waste/
+data/yolo-seg-waste/
+results/metrics/resnet18_training.lo
