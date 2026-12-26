@@ -1,8 +1,6 @@
 # Waste Intelligence
 ## Waste Sorting & Recycling Quality Controller
 
-Deep Learning PBL — Project 07 | Circular Economy
-
 A Java/DJL deep-learning prototype for analysing mixed waste, detecting materials, estimating composition, purity and contamination, and supporting recycling-quality decisions.
 
 ## Classes
